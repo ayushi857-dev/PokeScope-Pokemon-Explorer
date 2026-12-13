@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Pokémon Viewer</h1>
+    <form class="search" id="form">
+      <input id="q" placeholder="Name or number, e.g. pikachu or 25" autocomplete="off" />
+      <button class="btn" type="submit">Find</button>
+    </form>
+    <div class="chips">
+      <button data-q="pikachu">Pikachu</button>
+      <button data-q="charizard">Charizard</button>
+      <button data-q="bulbasaur">Bulbasaur</button>
+      <button data-q="gengar">Gengar</button>
+      <button data-q="lucario">Lucario</button>
+    </div>
+    <section class="card" id="card"><div class="loading"></div></section>
+    <div class="nav">
+      <button id="prev">← Prev</button>
+      <button id="next">Next →</button>
+    </div>
+    <div class="msg" id="msg"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
